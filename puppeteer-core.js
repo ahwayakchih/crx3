@@ -10,6 +10,7 @@ const chromeToPupeteer = [
 	 * https://pptr.dev/supported-browsers#supported-browser-version-list
 	 */
 	// Chromium version, Last compatible puppeteer version
+	['158.0.8127.91', '26.0.0'],
 	['158.0.8127.88', '25.19.0'],
 	['157.0.8103.78', '25.18.0'],
 	['157.0.8103.50', '25.17.0'],
